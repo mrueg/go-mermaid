@@ -1,9 +1,9 @@
-github.com/chromedp/cdproto v0.160.8 h1:4PfdGeKLRU/q8Rn9kIEmGEUnN4I+Kcf/8jkMLDFUIwA=
-github.com/chromedp/cdproto v0.160.8/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
-github.com/chromedp/chromedp v0.24.0 h1:bARawUSS5gshTOsNbFz2YFJyjaQCt7IHcW6E2mqDABQ=
-github.com/chromedp/chromedp v0.24.0/go.mod h1:cz9BPo2oR1YBCu7e+KTdO+7uMvTTuEYh11fErlxdCuQ=
-github.com/dreampuf/mermaid.go v0.7.1 h1:2oTlT2NUtLr9IwPh9opxH70iwfqq5qTxScfZMg4d6jk=
-github.com/dreampuf/mermaid.go v0.7.1/go.mod h1:YAquDvyZB9bzDOVOPWmEo+ZuB0ov5QL+CIjzbBuSYZk=
+github.com/chromedp/cdproto v0.161.5 h1:Dh1U7/bIKJcbPRph4dyQQhBAJg0C1dATmyBkTmt5VyU=
+github.com/chromedp/cdproto v0.161.5/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
+github.com/chromedp/chromedp v0.24.8 h1:4G5nbRfAwyd77xBn9W0xstMOBUlWjzeE6q6APQDmKjg=
+github.com/chromedp/chromedp v0.24.8/go.mod h1:hbK42YeL5ZGITwaX49ro9A1DEWaE3wIPkcHvkKv9Kfo=
+github.com/dreampuf/mermaid.go v0.7.3 h1:mOwa5dxvp50rC5xLhOW0elUvaGw3A6WZHwvOtBDPX2U=
+github.com/dreampuf/mermaid.go v0.7.3/go.mod h1:uSmsYJC9ccdAwGtkzkiWo3GPxcYHkU/+zqqq1hYTaAo=
 github.com/go-json-experiment/json v1.27.2 h1:rZIyqYh+Qq+nEa+Y5iwohr8h7G/MfLJqu2CD4/ZONqM=
 github.com/go-json-experiment/json v1.27.2/go.mod h1:tphK2c80bpPhMOI4v6bIc2xWywPfbqi1Z06+RcrMkDg=
 github.com/mattn/go-colorable v0.1.14 h1:9A9LHSqF/7dyVVX6g0U9cwm9pG3kP9gSzcuIPHPsaIE=
