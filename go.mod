@@ -3,13 +3,13 @@ module github.com/mrueg/go-mermaid
 go 1.27
 
 require (
-	github.com/dreampuf/mermaid.go v0.7.3
+	github.com/dreampuf/mermaid.go v0.7.4
 	github.com/rs/zerolog v1.35.1
 	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
-	github.com/chromedp/cdproto v0.161.5 // indirect
+	github.com/chromedp/cdproto v0.162.4 // indirect
 	github.com/chromedp/chromedp v0.24.8 // indirect
 	github.com/go-json-experiment/json v1.27.2 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
